@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "campaigns": []
+  "campaigns": [
+    {
+      "id": "event-720-2026-12",
+      "gold": 720,
+      "startsAt": "2026-12-23T06:49:24Z",
+      "endsAt": "2026-12-30T06:49:24Z"
+    }
+  ]
 }
